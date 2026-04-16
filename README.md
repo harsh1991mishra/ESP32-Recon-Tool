@@ -1,10 +1,23 @@
-🛡️ ESP32 Hardware Recon Tool
-A portable Wi-Fi auditing tool built for passive reconnaissance and Rogue Access Point (Evil Twin) detection.
+# 🛡️ ESP32-Recon-Tool
+**Hardware-Level Wi-Fi Auditing & Reconnaissance Framework**
 
-Key Features:
+A lightweight, JavaScript-based security tool developed for the ESP32 platform. This tool is designed for passive network reconnaissance, Rogue Access Point (Evil Twin) detection, and automated security logging.
 
-Zero-Trace Scanning: Uses passive Wi-Fi hooks to map nearby infrastructure.
+## 🚀 Features
+- **Passive SSID Discovery:** Maps all nearby access points without broadcasting a connection.
+- **Evil Twin Detection:** Intelligent logic to flag suspicious duplicate networks based on signal strength and MAC addresses.
+- **Security Audit Logging:** Generates structured reports of the local RF environment.
+- **Data Analyst Integration:** Outputs audit data in CSV-ready format for post-scan analysis.
 
-Evil Twin Alerts: Logic-based detection of spoofed SSIDs.
+## 🛠️ Installation
+1. Install the **Espruino Web IDE** (Chrome Extension or Native App).
+2. Connect your ESP32 via USB.
+3. Select the correct COM port and click **Connect**.
+4. Upload `main.js` to the device.
 
-Automated Reporting: Generates text-based logs for post-audit analysis.
+## 📖 Usage
+1. Open the terminal in the Espruino IDE.
+2. Run `runNetworkAudit();` to start a scan.
+3. To view the results in a format ready for Excel/Jupyter, use:
+   ```javascript
+   generateCSVReport();
